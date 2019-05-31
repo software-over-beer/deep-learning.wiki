@@ -6,4 +6,4 @@ Deep Learning requires prior knowledge of Linear Algebra, Probability and Statis
 You should also be familiar with python. There are tons of videos and courses online that will teach you the basics of python. I would recommend checking out [[w3school's|https://www.w3schools.com/python/python_intro.asp]] introduction to python. It's a super easy language to learn, and this site covers a lot of the basics.
 
 ## A Can-Do Attitude
-Don't be a wuss. There's a ton of opportunity within this field, but half-assing it is not going to cut it.
+Don't be a wuss. There's a ton of opportunity within this field, but half-assing it is not going to cut it. 
