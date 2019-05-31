@@ -26,7 +26,9 @@ If you're looking for a way to quickly learn the ins and outs of deep learning, 
 
 I believe if you put the time into this course, do the exercises, and ask questions, it will be worth your while.
 
-Feedback is always appreciated! 
+**Disclaimer:** Part of the fun for me in making this course will be to teach it over a unique bottle of beer in each video. I will probably spend a few seconds kicking each video off with an introduction of that video's material and beer. If that does not interest you, just skip the first 20 seconds.
+
+Feedback on course material is always welcome and appreciated (as are recommendations for beer)! 
 
 ## Status Report
 
