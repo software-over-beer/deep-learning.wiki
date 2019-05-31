@@ -33,3 +33,13 @@ Video:
 Notes:
 
 Link to Python files:
+
+## Lesson 4 (?): Activation functions
+
+Video:
+
+Notes:
+
+Link to Python files:
+
+## Whatever else
