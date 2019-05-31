@@ -1,3 +1,5 @@
-Before We Get Started
-* [Prerequisites](Prerequisites)
+[[Course Contents|Course-Contents]]
+
+**Before We Get Started**
+* [[Prerequisites|Prerequisites]]
 * [Setting up](Setting Up)
