@@ -1,3 +1,3 @@
 Before We Get Started
-* Prerequisites (get linked)
-* Setting up (get linked)
+* [Prerequisites](Prerequisites)
+* [Setting up](Setting Up)
