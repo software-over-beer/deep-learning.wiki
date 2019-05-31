@@ -1,3 +1,5 @@
+[[Welcome!|home]]
+
 [[Course Contents|Course-Contents]]
 
 **Before We Get Started**
