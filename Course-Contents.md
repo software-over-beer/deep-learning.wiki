@@ -1,0 +1,1 @@
+Here's the rundown on what this course will cover:
